@@ -108,6 +108,7 @@ window.I18N.es = {
   "hr1": "Suites automatizadas y manuales para los flujos de negocio principales.",
   "hr2": "Framework E2E con Cypress y page object model.",
   "hr3": "Pruebas de API con Postman y Newman en CI/CD.",
+  "hr4": "Automatización de pruebas móviles con Appium.",
   "integration_tests": "Pruebas de integración",
   "intermediate": "Intermedio",
   "istqb_study_app_desc": "PWA para prepararse para ISTQB Foundation Level con repetición espaciada y simulador de examen.",
@@ -124,6 +125,7 @@ window.I18N.es = {
   "jr3": "Validación de modelos de IA y chatbots en WhatsApp y redes sociales (LLM Testing, MCP).",
   "jr4": "Diseño de pruebas asistido por IA (Copilot, MCP) y mejora de procesos CI/CD (Docker, AWS).",
   "jr5": "Pruebas de apps móviles (React Native, y Flutter con Patrol) en Android e iOS.",
+  "jr6": "Servidores AWS y Amplify; contenedores Docker gestionados por SSH.",
   "lang_en": "Inglés",
   "lang_es": "Español",
   "lang_label": "Idioma",
@@ -177,6 +179,7 @@ window.I18N.es = {
   "professional_profile": "Perfil Profesional",
   "programming": "Lenguajes de Programación",
   "projects": "Proyectos",
+  "pw_date": "Febrero 2026 - Actualidad",
   "pw_desc": "Framework E2E en TypeScript y Playwright para una plataforma social, con documentación de QA completa.",
   "pw_li1": "Page Object Model en 9 flujos críticos, datos con Faker y setup de autenticación reutilizable",
   "pw_li3": "Reportes Allure, plan de pruebas, matriz de trazabilidad y reporte de defectos",
@@ -288,5 +291,6 @@ window.I18N.es = {
   "zabud_date": "Enero 2020 - Mayo 2022",
   "zr1": "Pruebas manuales y automatizadas en Java con Selenium.",
   "zr2": "Arquitectura de automatización escalable: Selenium WebDriver, TestNG, Maven.",
-  "zr3": "Validación de PostgreSQL y MongoDB y pruebas de rendimiento con JMeter."
+  "zr3": "Validación de PostgreSQL y MongoDB y pruebas de rendimiento con JMeter.",
+  "zr4": "Pruebas de API REST y SOAP con Karate y Serenity BDD; documentación en Confluence."
 };
