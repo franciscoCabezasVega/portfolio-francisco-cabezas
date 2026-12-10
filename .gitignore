@@ -1,0 +1,6 @@
+# Puntos de control: locales a esta máquina (el repo es público)
+.claude/checkpoints/
+
+# Archivos de trabajo locales, no se publican
+CLAUDE.md
+.claude/
