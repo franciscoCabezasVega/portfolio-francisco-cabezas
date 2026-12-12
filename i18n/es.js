@@ -119,7 +119,7 @@ window.I18N.es = {
   "ja1": "Reduje el tiempo de regresión con automatización y ejecución paralela.",
   "ja2": "Menos incidentes críticos en producción con mejor validación previa y pruebas de humo automatizadas.",
   "ja3": "Mayor cobertura con automatización estratégica y validación de modelos de IA.",
-  "ja4": "Liderazgo de QA por más de 2 años: definí KPIs de calidad (Test Coverage, Defect Density, Reopen Rate) y Quality Gates, con seguimiento en un tablero de métricas.",
+  "ja4": "Liderazgo de QA por más de <span class=\"lead-years\" data-since=\"2024-01-01\"><span data-num>2</span> <span data-unit data-i18n=\"years\">años</span></span>: definí KPIs de calidad (Test Coverage, Defect Density, Reopen Rate) y Quality Gates, con seguimiento en un tablero de métricas.",
   "jelou_date": "Febrero 2023 - Actualidad",
   "jr1": "Pruebas manuales y automatizadas: funcionales, de regresión y API.",
   "jr2": "Suites de automatización E2E con Cypress y Playwright.",

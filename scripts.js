@@ -60,7 +60,7 @@
 
     // Años de uso calculados desde la fecha de inicio (data-since="AAAA-MM-DD").
     const today = new Date();
-    $$(".skill-years[data-since]").forEach((el) => {
+    $$(".skill-years[data-since], .lead-years[data-since]").forEach((el) => {
       const [y, m, d] = el.dataset.since.split("-").map(Number);
       let years = today.getFullYear() - y;
       if (today < new Date(today.getFullYear(), m - 1, d)) years -= 1;
