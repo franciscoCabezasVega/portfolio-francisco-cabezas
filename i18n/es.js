@@ -294,5 +294,5 @@ window.I18N.es = {
   "zr1": "Pruebas manuales y automatizadas en Java con Selenium.",
   "zr2": "Arquitectura de automatización escalable: Selenium WebDriver, TestNG, Maven.",
   "zr3": "Validación de PostgreSQL y MongoDB y pruebas de rendimiento con JMeter.",
-  "zr4": "Pruebas de API REST y SOAP con Karate y Serenity BDD; documentación en Confluence."
+  "zr4": "Pruebas de API REST y SOAP con Karate, SoapUI y Serenity BDD; documentación en Confluence."
 };
