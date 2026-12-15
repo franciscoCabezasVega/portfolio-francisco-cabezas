@@ -31,6 +31,7 @@ window.I18N.es = {
   "ai_testing_techniques": "Técnicas de Pruebas de IA y LLMs",
   "ai_tools": "Herramientas de IA",
   "api_perf": "API y rendimiento",
+  "unit_usability": "Pruebas unitarias y de usabilidad",
   "automation_framework": "Framework de Automatización",
   "black_box_testing": "Pruebas de Caja Negra",
   "black_box_testing_techniques": "Técnicas de Pruebas de Caja Negra",
